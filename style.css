@@ -108,6 +108,21 @@ header p {
   padding-bottom: 4px;
 }
 
+.subsection-title {
+  font-size: 1.15rem;
+  margin-top: 2.5rem;
+  margin-bottom: 0;
+  color: var(--primary);
+}
+
+.section-title + .subsection-title {
+  margin-top: 0.6rem;
+}
+
+.subsection-title + .research-list {
+  margin-top: 0.5rem;
+}
+
 /* ---------- LIST SECTIONS ---------- */
 .research-list,
 .presentation-list,
